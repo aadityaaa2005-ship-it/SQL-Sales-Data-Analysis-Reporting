@@ -49,4 +49,4 @@ This project demonstrates a database-driven sales analytics workflow using SQL, 
 The project uses 15 manually created sample sales transactions for demonstration and learning purposes. The data is simulated and does not represent actual business transactions.
 
 ## Author
-Komal Dhokale
+Aditya Shinde
